@@ -1,0 +1,5 @@
+{
+  "name": "選手の成績調子比べ",
+  "description": "Check the recent condition of NPB and MLB baseball players visualized with dynamic Kaomoji based on their last week's performance.",
+  "requestFramePermissions": []
+}
